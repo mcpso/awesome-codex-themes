@@ -68,6 +68,7 @@ The app ships built-in classics (Catppuccin, Monokai, Solarized) plus official p
 
 - [ychampion/codex-themes](https://github.com/ychampion/codex-themes) — Open-source theme manager for Codex CLI: validates community themes, previews in the terminal, installs `.tmTheme` files, writes reversible `config.toml`, ships status-line presets, and exports matching palettes for Windows Terminal, iTerm2, Ghostty, and Alacritty. `MIT`
 - [Nick2bad4u/codex-terminal-themes](https://github.com/Nick2bad4u/codex-terminal-themes) — Gallery, installer, picker, and diagnostic CLI for 200+ TextMate themes packaged specifically for Codex terminal syntax highlighting. `MIT`
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - Any `.tmTheme` collection works too — e.g. the hundreds of schemes bundled with [bat](https://github.com/sharkdp/bat) or from [TextMate/Sublime theme galleries](https://tmtheme-editor.glitch.me/); drop the file into `~/.codex/themes/`.
 
 ## Codex App Themes
